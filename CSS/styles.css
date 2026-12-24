@@ -1,0 +1,1378 @@
+
+
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:wght@300;400;500;600;700&family=UnifrakturMaguntia&display=swap');
+
+
+/* CONFIGURACIÓN GENERAL */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    width: 100%;
+    min-height: 100%;
+}
+
+body {
+    width: 100%;
+    min-height: 100vh;
+    min-height: 100dvh;
+
+    background: #080d18;
+    color: white;
+
+    font-family: 'Cormorant Garamond', serif;
+    overflow: hidden;
+}
+
+
+/* ESCENA 1: PORTADA */
+
+.intro {
+    width: 100%;
+    min-height: 100vh;
+    min-height: 100dvh;
+
+    position: relative;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 35px 20px;
+
+    background:
+        linear-gradient(
+            rgba(4, 8, 18, 0.45),
+            rgba(4, 8, 18, 0.78)
+        ),
+        url('../assets/images/hogwarts.jpg');
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    transition: opacity 1s ease, transform 1s ease;
+}
+
+.intro-content {
+    position: relative;
+    z-index: 2;
+
+    width: 100%;
+    max-width: 500px;
+
+    padding: 15px;
+
+    text-align: center;
+
+    animation: appear 2s ease;
+}
+
+.eyebrow {
+    font-family: 'Cinzel', serif;
+    font-size: 10px;
+    letter-spacing: 3px;
+
+    color: #d6b778;
+
+    margin-bottom: 30px;
+}
+
+h1 {
+    font-family: 'Cinzel', serif;
+
+    font-size: clamp(28px, 8vw, 48px);
+    font-weight: 400;
+
+    line-height: 1.35;
+
+    color: #f4eee1;
+}
+
+h1 span {
+    color: #d6b778;
+}
+
+.recipient {
+    font-size: 25px;
+    margin-top: 25px;
+
+    color: #e9d9b6;
+    font-style: italic;
+}
+
+.intro-message {
+    font-size: 19px;
+    line-height: 1.5;
+
+    color: #c8c5c0;
+    margin-top: 18px;
+}
+
+button {
+    font-family: 'Cinzel', serif;
+    cursor: pointer;
+}
+
+#startButton {
+    margin-top: 40px;
+
+    min-height: 52px;
+    min-width: 200px;
+
+    padding: 15px 25px;
+
+    background: transparent;
+    border: 1px solid #c7a76a;
+
+    color: #e8d5a9;
+
+    font-size: 11px;
+    letter-spacing: 2px;
+
+    transition: all 0.4s ease;
+}
+
+#startButton:hover {
+    background: #c7a76a;
+    color: #101522;
+
+    box-shadow: 0 0 25px rgba(199, 167, 106, 0.4);
+}
+
+.bottom-text {
+    position: absolute;
+    bottom: 25px;
+
+    width: 100%;
+    padding: 0 15px;
+
+    text-align: center;
+
+    font-family: 'Cinzel', serif;
+    font-size: 9px;
+    letter-spacing: 2px;
+
+    color: #a99b7b;
+}
+
+
+/* NIEVE */
+
+.snow-container {
+    position: absolute;
+    inset: 0;
+
+    overflow: hidden;
+    pointer-events: none;
+
+    z-index: 1;
+}
+
+.snowflake {
+    position: absolute;
+    top: -20px;
+
+    background: white;
+    border-radius: 50%;
+
+    opacity: 0.7;
+
+    animation: snowfall linear infinite;
+}
+
+
+/* ESCENA 2: CARTA */
+
+.letter-scene {
+    position: fixed;
+    inset: 0;
+
+    width: 100%;
+    min-height: 100vh;
+    min-height: 100dvh;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 25px 20px;
+
+    background: #10131c;
+
+    opacity: 1;
+    transition: opacity 1s ease;
+
+    overflow-y: auto;
+}
+
+.letter-background {
+    position: absolute;
+    inset: 0;
+
+    background:
+        radial-gradient(
+            ellipse at center,
+            rgba(115, 78, 39, 0.20),
+            transparent 70%
+        ),
+        linear-gradient(
+            180deg,
+            #111827,
+            #080b12
+        );
+}
+
+.letter-content {
+    position: relative;
+    z-index: 2;
+
+    width: 100%;
+    max-width: 430px;
+
+    text-align: center;
+
+    padding: 25px 0;
+}
+
+.letter-eyebrow {
+    font-family: 'Cinzel', serif;
+
+    font-size: 9px;
+    letter-spacing: 3px;
+
+    color: #bca16b;
+
+    margin-bottom: 20px;
+}
+
+.letter-content h2 {
+    font-family: 'Cinzel', serif;
+
+    font-size: clamp(23px, 7vw, 34px);
+    font-weight: 400;
+
+    line-height: 1.4;
+
+    color: #f1e6d1;
+}
+
+.letter-description {
+    max-width: 300px;
+
+    margin: 15px auto 45px;
+
+    font-size: 18px;
+    line-height: 1.5;
+
+    color: #b8b5b0;
+}
+
+
+/* SOBRE */
+
+.envelope-container {
+    position: relative;
+
+    width: min(82vw, 340px);
+    aspect-ratio: 1.45 / 1;
+
+    margin: 0 auto;
+
+    perspective: 1000px;
+}
+
+.envelope-back {
+    position: absolute;
+    inset: 0;
+
+    background: #d5bb91;
+
+    border: 1px solid #b49768;
+
+    border-radius: 4px;
+
+    box-shadow: 0 15px 40px rgba(0,0,0,0.4);
+
+    z-index: 1;
+}
+
+
+/* PERGAMINO */
+
+.letter-paper {
+    position: absolute;
+
+    left: 5%;
+    top: 5%;
+
+    width: 90%;
+    height: 90%;
+
+    background:
+        linear-gradient(
+            135deg,
+            #f4e6c8,
+            #e3cda7
+        );
+
+    color: #493728;
+
+    z-index: 2;
+
+    padding: 20px 16px;
+
+    transform: translateY(0);
+
+    transition: transform 1.2s ease;
+
+    opacity: 0;
+
+    border: 1px solid #c8ad81;
+
+    overflow: hidden;
+}
+
+.paper-content {
+    text-align: left;
+}
+
+.paper-heading {
+    font-family: 'Cinzel', serif;
+    font-size: 7px;
+    letter-spacing: 1px;
+
+    text-align: center;
+}
+
+.paper-divider {
+    width: 100%;
+    height: 1px;
+
+    background: #9c805c;
+
+    margin: 12px 0;
+}
+
+.paper-content h3 {
+    font-size: 19px;
+    margin-bottom: 10px;
+}
+
+.paper-content p {
+    font-size: 15px;
+    line-height: 1.35;
+
+    margin-bottom: 8px;
+}
+
+.paper-signature {
+    font-style: italic;
+    text-align: right;
+    margin-top: 15px;
+}
+
+
+/* FRENTE DEL SOBRE */
+
+.envelope-front {
+    position: absolute;
+    inset: 0;
+    background: #b89a72;
+    clip-path: polygon(0 0, 50% 58%, 100% 0, 100% 100%, 0 100%);
+    z-index: 3;
+}
+
+
+/* SOLAPA DEL SOBRE */
+
+.envelope-flap {
+    position: absolute;
+    inset: 0;
+    background: #d8c19a;
+    clip-path: polygon(0 0, 50% 58%, 100% 0);
+    transform-origin: top;
+    transition: transform 1s ease;
+    z-index: 4;
+    pointer-events: none;
+}
+
+
+/* SELLO DE CERA AG */
+
+.wax-seal {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 82px;
+    height: 82px;
+    border-radius: 50%;
+    border: 3px solid #a77b45;
+    background: radial-gradient(circle at 35% 30%, #a83d46, #681c2b 70%, #45111d);
+    box-shadow:
+        0 5px 15px rgba(0, 0, 0, .45),
+        inset 0 0 10px rgba(0, 0, 0, .4);
+    color: #e7c68c;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    z-index: 10;
+    transition: all .4s ease;
+}
+
+.wax-seal span {
+    font-family: 'UnifrakturMaguntia', serif;
+    font-size: 39px;
+    line-height: 1;
+    text-shadow: 1px 2px 3px #41121a;
+}
+
+.wax-seal small {
+    font-size: 10px;
+}
+
+.wax-seal:hover {
+    box-shadow:
+        0 0 25px rgba(221, 178, 101, .7),
+        inset 0 0 15px rgba(255, 255, 255, .15);
+    filter: brightness(1.2);
+}
+
+.wax-seal span {
+    font-family: 'Cinzel', serif;
+
+    font-size: 39px;
+    line-height: 1;
+
+    text-shadow: 1px 2px 3px #41121a;
+}
+
+.wax-seal small {
+    font-size: 10px;
+}
+
+.wax-seal:hover {
+    box-shadow:
+        0 0 25px rgba(221, 178, 101, 0.7),
+        inset 0 0 15px rgba(255,255,255,0.15);
+
+    filter: brightness(1.2);
+}
+
+
+/* INSTRUCCIÓN */
+
+.seal-instruction {
+    margin-top: 30px;
+
+    font-family: 'Cinzel', serif;
+    font-size: 9px;
+
+    letter-spacing: 2px;
+
+    color: #c5a66c;
+
+    animation: pulse 2s infinite;
+}
+
+
+/* ESTADOS DE TRANSICIÓN */
+
+.hidden {
+    display: none;
+}
+
+.fade-out {
+    opacity: 0;
+    transform: scale(1.05);
+    pointer-events: none;
+}
+
+.fade-in {
+    animation: sceneAppear 1.2s ease forwards;
+}
+
+.envelope-container.opened .envelope-flap {
+    transform: rotateX(180deg);
+}
+
+.envelope-container.opened .wax-seal {
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(0.5);
+    pointer-events: none;
+}
+
+.envelope-container.opened .letter-paper {
+    opacity: 1;
+    transform: translateY(-85%);
+    transition-delay: 0.6s;
+}
+
+.envelope-container.opened .envelope-front {
+    z-index: 1;
+}
+
+.envelope-container.opened .letter-paper {
+    opacity: 1;
+    transform: translateY(0);
+    transition-delay: .6s;
+}
+
+
+/* ANIMACIONES */
+
+@keyframes snowfall {
+    to {
+        transform: translateY(110vh) translateX(50px);
+    }
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes sceneAppear {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes pulse {
+    0%, 100% {
+        opacity: 0.6;
+    }
+
+    50% {
+        opacity: 1;
+    }
+}
+
+
+/* TABLETS Y ESCRITORIO */
+
+@media (min-width: 768px) {
+
+    .intro-content {
+        max-width: 750px;
+    }
+
+    h1 {
+        font-size: 58px;
+    }
+
+    .recipient {
+        font-size: 32px;
+    }
+
+    .intro-message {
+        font-size: 22px;
+    }
+
+}
+
+/* INDICADOR TOUCH CON VARITA */
+.envelope-container {
+    position: relative;
+    isolation: isolate;
+}
+
+.touch-indicator {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 110px;
+    height: 110px;
+    z-index: 12;
+    pointer-events: none;
+
+    /* Ajuste de posición para llevar la punta al sello */
+    transform: translate(calc(-1% - 20%), calc(-135% + 160px));
+}
+
+.magic-wand {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    filter: drop-shadow(0 3px 5px rgba(0, 0, 0, .6));
+    animation: wandTouch 1.3s ease-in-out infinite;
+}
+
+@keyframes wandTouch {
+    0%, 100% {
+        transform: translateY(-5px);
+    }
+
+    40%, 60% {
+        transform: translateY(3px);
+    }
+}
+
+/* BOTÓN PARA LEER LA CARTA */
+.read-letter-button {
+    display: block;
+    margin: 35px auto 0;
+    padding: 13px 25px;
+    background: transparent;
+    border: 1px solid #c7a76a;
+    color: #e8d5a9;
+    font-family: 'Cinzel', serif;
+    font-size: 11px;
+    letter-spacing: 2px;
+    cursor: pointer;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(10px);
+    transition: all .5s ease;
+}
+
+.envelope-container.opened ~ .read-letter-button {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.read-letter-button:hover {
+    background: #c7a76a;
+    color: #101522;
+}
+
+/* ESCENA 3: CARTA COMPLETA */
+.message-scene {
+    position: fixed;
+    inset: 0;
+    z-index: 20;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    padding: 30px 15px;
+    overflow-y: auto;
+    background: #17120e;
+    opacity: 1;
+}
+
+.message-background {
+    position: fixed;
+    inset: 0;
+    background:
+        radial-gradient(ellipse at center, rgba(157, 112, 54, .2), transparent 75%),
+        linear-gradient(135deg, #211a14, #090b11);
+}
+
+.parchment-container {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    max-width: 650px;
+    margin: auto;
+    padding: 10px 0;
+    animation: parchmentAppear 1.2s ease both;
+}
+
+.parchment {
+    position: relative;
+    padding: 35px 25px;
+    color: #493727;
+    background:
+        radial-gradient(ellipse at 15% 20%, rgba(151, 105, 52, .10), transparent 40%),
+        radial-gradient(ellipse at 85% 80%, rgba(151, 105, 52, .12), transparent 40%),
+        linear-gradient(135deg, #f4e8cd, #e8d5b1 55%, #f0e1c1);
+    border: 1px solid #b99a6b;
+    box-shadow:
+        0 15px 50px rgba(0, 0, 0, .5),
+        inset 0 0 35px rgba(113, 76, 37, .15);
+}
+
+.parchment-decoration {
+    text-align: center;
+    color: #a27c43;
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.parchment-heading {
+    text-align: center;
+    font-family: 'Cinzel', serif;
+    font-size: 9px;
+    letter-spacing: 3px;
+    color: #927344;
+}
+
+.parchment-divider {
+    width: 70%;
+    height: 1px;
+    margin: 20px auto 30px;
+    background: linear-gradient(90deg, transparent, #a78b60, transparent);
+}
+
+.message-text {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 19px;
+    line-height: 1.65;
+    text-align: left;
+}
+
+.letter-greeting {
+    font-family: 'Cinzel', serif;
+    font-size: 21px;
+    font-weight: 500;
+    margin-bottom: 25px;
+    color: #593d27;
+}
+
+.letter-paragraph {
+    margin-bottom: 22px;
+    opacity: 0;
+    animation: paragraphAppear 1s ease forwards;
+}
+
+.letter-paragraph:nth-of-type(1) { animation-delay: 1s; }
+.letter-paragraph:nth-of-type(2) { animation-delay: 2s; }
+.letter-paragraph:nth-of-type(3) { animation-delay: 3s; }
+.letter-paragraph:nth-of-type(4) { animation-delay: 4s; }
+.letter-paragraph:nth-of-type(5) { animation-delay: 5s; }
+.letter-paragraph:nth-of-type(6) { animation-delay: 6s; }
+.letter-paragraph:nth-of-type(7) { animation-delay: 7s; }
+.letter-paragraph:nth-of-type(8) { animation-delay: 8s; }
+.letter-paragraph:nth-of-type(9) { animation-delay: 9s; }
+
+.letter-christmas {
+    margin-top: 35px;
+    font-family: 'Cinzel', serif;
+    font-size: 19px;
+    font-weight: 600;
+}
+
+.letter-closing {
+    font-style: italic;
+}
+
+.letter-signature {
+    text-align: right;
+    font-style: italic;
+    margin-top: 30px;
+}
+
+.parchment-footer {
+    margin-top: 35px;
+    text-align: center;
+    font-family: 'Cinzel', serif;
+    font-size: 8px;
+    letter-spacing: 2px;
+    color: #98794d;
+}
+
+@keyframes paragraphAppear {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes parchmentAppear {
+    from {
+        opacity: 0;
+        transform: translateY(25px) scale(.98);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+/* ADAPTACIÓN A ESCRITORIO */
+@media (min-width: 768px) {
+    .message-scene {
+        padding: 45px 25px;
+    }
+
+    .parchment {
+        padding: 55px 65px;
+    }
+
+    .message-text {
+        font-size: 21px;
+        line-height: 1.75;
+    }
+
+    .letter-greeting {
+        font-size: 25px;
+    }
+}
+
+/* CONTROL DE VISIBILIDAD DE LAS ESCENAS */
+.hidden {
+    display: none !important;
+}
+
+
+/* ==================================
+   BOTÓN PARA DESCUBRIR EL RECUERDO
+================================== */
+
+.continue-memory-button {
+    display: block;
+    margin: 35px auto 10px;
+    padding: 14px 25px;
+    background: transparent;
+    border: 1px solid #98794d;
+    color: #76562e;
+    font-family: 'Cinzel', serif;
+    font-size: 11px;
+    letter-spacing: 2px;
+    cursor: pointer;
+    opacity: 0;
+    animation: memoryButtonAppear 1.5s ease forwards;
+    animation-delay: 10s;
+    transition: all .4s ease;
+}
+
+.continue-memory-button:hover {
+    background: #98794d;
+    color: #fff4df;
+    box-shadow: 0 0 20px rgba(152, 121, 77, .4);
+}
+
+@keyframes memoryButtonAppear {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* ==================================
+   ESCENA 4: EL PENSADERO
+================================== */
+
+.memory-scene {
+    position: fixed;
+    inset: 0;
+    z-index: 30;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 35px 20px;
+    overflow-y: auto;
+    background: #080d18;
+    color: #e8e1d3;
+}
+
+.memory-background {
+    position: fixed;
+    inset: 0;
+    background:
+        radial-gradient(ellipse at 50% 45%, rgba(91, 139, 170, .22), transparent 55%),
+        radial-gradient(ellipse at 50% 100%, rgba(69, 91, 130, .15), transparent 60%),
+        linear-gradient(180deg, #101a2b, #080b13 85%);
+}
+
+.memory-content {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    max-width: 650px;
+    text-align: center;
+    padding: 35px 10px;
+    animation: memoryContentAppear 1.5s ease both;
+}
+
+.memory-eyebrow {
+    font-family: 'Cinzel', serif;
+    font-size: 10px;
+    letter-spacing: 4px;
+    color: #a9c6d9;
+    margin-bottom: 25px;
+}
+
+.memory-content h2 {
+    font-family: 'Cinzel', serif;
+    font-size: clamp(24px, 6vw, 38px);
+    font-weight: 400;
+    line-height: 1.5;
+    color: #f0e8d9;
+    max-width: 550px;
+    margin: 0 auto;
+}
+
+.memory-description {
+    max-width: 390px;
+    margin: 20px auto 10px;
+    font-size: 19px;
+    line-height: 1.6;
+    color: #c2c9d1;
+}
+
+
+/* ==================================
+   PENSADERO MÁGICO
+================================== */
+
+.pensieve-container {
+    position: relative;
+    width: 260px;
+    height: 210px;
+    margin: 45px auto 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.pensieve-glow {
+    position: absolute;
+    width: 220px;
+    height: 140px;
+    border-radius: 50%;
+    background: rgba(130, 193, 220, .18);
+    filter: blur(35px);
+    animation: pensieveGlow 3s ease-in-out infinite;
+}
+
+.pensieve-basin {
+    position: relative;
+    width: 230px;
+    height: 105px;
+    border-radius: 50%;
+    background:
+        linear-gradient(180deg, #aab9c3, #536b7d 35%, #263c50 75%, #8195a1);
+    border: 3px solid #9aabb5;
+    box-shadow:
+        0 12px 25px rgba(0, 0, 0, .6),
+        inset 0 5px 12px rgba(255, 255, 255, .35),
+        0 0 30px rgba(139, 198, 221, .3);
+    overflow: hidden;
+    z-index: 2;
+}
+
+.pensieve-basin::before {
+    content: "";
+    position: absolute;
+    inset: 8px;
+    border-radius: 50%;
+    background: linear-gradient(180deg, #172b40, #7cacc0 55%, #243c55);
+    border: 2px solid rgba(215, 228, 234, .65);
+    box-shadow: inset 0 0 25px rgba(172, 226, 244, .5);
+}
+
+.pensieve-liquid {
+    position: absolute;
+    z-index: 2;
+    width: 150px;
+    height: 55px;
+    left: 50%;
+    top: 25px;
+    transform: translateX(-50%);
+    border-radius: 50%;
+    background:
+        radial-gradient(ellipse, #e0f8ff 0%, #9bd7ed 25%, #5488a8 65%, transparent 75%);
+    filter: blur(3px);
+    opacity: .9;
+    animation: liquidPulse 3s ease-in-out infinite;
+}
+
+.pensieve-basin::after {
+    content: "";
+    position: absolute;
+    z-index: 3;
+    width: 180px;
+    height: 70px;
+    left: 50%;
+    top: 14px;
+    transform: translateX(-50%);
+    border-radius: 50%;
+    border-top: 2px solid rgba(226, 245, 255, .75);
+    box-shadow: 0 -5px 12px rgba(197, 234, 255, .3);
+}
+
+.memory-particles {
+    position: absolute;
+    z-index: 4;
+    top: 5px;
+    color: #e1f8ff;
+    font-size: 32px;
+    text-shadow: 0 0 15px #a9eaff, 0 0 30px #78c7eb;
+    animation: floatingMemory 3s ease-in-out infinite;
+}
+
+
+/* ==================================
+   MENSAJE Y BOTÓN DEL RECUERDO
+================================== */
+
+.memory-instruction {
+    margin-top: 20px;
+    font-family: 'Cinzel', serif;
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: #a9c6d9;
+    animation: pulse 2.5s infinite;
+}
+
+#revealMemoryButton {
+    margin-top: 30px;
+    padding: 15px 28px;
+    background: rgba(120, 164, 190, .08);
+    border: 1px solid #9abbd0;
+    color: #d8edf7;
+    font-family: 'Cinzel', serif;
+    font-size: 11px;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: all .4s ease;
+}
+
+#revealMemoryButton:hover {
+    background: #9abbd0;
+    color: #101b29;
+    box-shadow: 0 0 25px rgba(154, 187, 208, .45);
+}
+
+
+/* ==================================
+   VIDEO DEL RECUERDO
+================================== */
+
+.memory-video-container {
+    width: 100%;
+    max-width: 560px;
+    margin: 35px auto 0;
+    animation: memoryContentAppear 1.5s ease both;
+}
+
+.memory-video-container video {
+    display: block;
+    width: 100%;
+    max-height: 65vh;
+    object-fit: contain;
+    background: #000;
+    border: 1px solid rgba(169, 198, 217, .5);
+    box-shadow: 0 0 35px rgba(114, 174, 207, .25);
+}
+
+
+/* ==================================
+   ANIMACIONES DEL PENSADERO
+================================== */
+
+@keyframes pensieveGlow {
+    0%, 100% {
+        opacity: .5;
+        transform: scale(.9);
+    }
+    50% {
+        opacity: 1;
+        transform: scale(1.15);
+    }
+}
+
+@keyframes liquidPulse {
+    0%, 100% {
+        opacity: .65;
+        transform: translateX(-50%) scale(.95);
+    }
+    50% {
+        opacity: 1;
+        transform: translateX(-50%) scale(1.08);
+    }
+}
+
+@keyframes floatingMemory {
+    0%, 100% {
+        transform: translateY(0) scale(.9);
+        opacity: .7;
+    }
+    50% {
+        transform: translateY(-18px) scale(1.15);
+        opacity: 1;
+    }
+}
+
+@keyframes memoryContentAppear {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* ==================================
+   ADAPTACIÓN A MÓVILES
+================================== */
+
+@media (max-width: 480px) {
+    .pensieve-container {
+        transform: scale(.9);
+        margin: 30px auto 15px;
+    }
+
+    .memory-content {
+        padding: 20px 5px;
+    }
+
+    .memory-description {
+        font-size: 17px;
+    }
+
+    .memory-eyebrow {
+        font-size: 9px;
+    }
+}
+
+/* ==================================
+   DESPERTAR MÁGICO DEL PENSADERO
+================================== */
+
+.pensieve-container.memory-awakened .pensieve-glow {
+    animation: portalSurge 1.8s ease-in-out infinite alternate;
+}
+
+.pensieve-container.memory-awakened .pensieve-liquid {
+    animation: liquidAwakening 1.2s ease-in-out infinite alternate;
+}
+
+.pensieve-container.memory-awakened .pensieve-basin {
+    box-shadow:
+        0 0 25px rgba(173, 216, 230, 0.6),
+        0 0 55px rgba(130, 190, 255, 0.35);
+    transition: box-shadow 1s ease;
+}
+
+.pensieve-container.memory-awakened .memory-particles {
+    animation: particleAwakening 1.5s ease-in-out infinite alternate;
+}
+
+/* Aparición del recuerdo */
+
+.memory-video-container.revealed {
+    animation: memoryPortalReveal 2s cubic-bezier(.16, 1, .3, 1) both;
+    transform-origin: center top;
+    will-change: opacity, transform, clip-path, filter;
+    position: relative;
+}
+
+.memory-video-container.revealed::before {
+    content: "";
+    position: absolute;
+    inset: -12px;
+    border-radius: 18px;
+    background: rgba(170, 210, 255, 0.35);
+    filter: blur(25px);
+    z-index: -1;
+    animation: portalLight 2s ease-out both;
+    pointer-events: none;
+}
+
+@keyframes portalSurge {
+    from {
+        opacity: 0.5;
+        transform: scale(1);
+        filter: blur(18px);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1.35);
+        filter: blur(28px);
+    }
+}
+
+@keyframes liquidAwakening {
+    from {
+        filter: brightness(1);
+        box-shadow: 0 0 15px rgba(160, 210, 255, 0.4);
+    }
+    to {
+        filter: brightness(1.8);
+        box-shadow: 0 0 40px rgba(180, 225, 255, 0.9);
+    }
+}
+
+@keyframes particleAwakening {
+    from {
+        opacity: 0.5;
+        transform: scale(1) rotate(0deg);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1.5) rotate(25deg);
+    }
+}
+
+@keyframes memoryPortalReveal {
+    0% {
+        opacity: 0;
+        transform: translateY(-65px) scale(0.75);
+        clip-path: circle(0% at 50% 0%);
+        filter: blur(15px) brightness(2);
+    }
+    45% {
+        opacity: 1;
+        filter: blur(5px) brightness(1.5);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+        clip-path: circle(150% at 50% 50%);
+        filter: blur(0) brightness(1);
+    }
+}
+
+@keyframes portalLight {
+    0% {
+        opacity: 0;
+        transform: scale(0.6);
+    }
+    45% {
+        opacity: 1;
+        transform: scale(1.1);
+    }
+    100% {
+        opacity: 0.25;
+        transform: scale(1);
+    }
+}
+
+/* ==================================
+   ESCENA FINAL
+================================== */
+
+.final-scene {
+    position: fixed;
+    inset: 0;
+    z-index: 40;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 25px;
+    overflow: hidden;
+    background: #080b16;
+}
+
+.final-background {
+    position: absolute;
+    inset: 0;
+    background:
+        radial-gradient(
+            ellipse at center,
+            rgba(54, 67, 105, 0.35),
+            transparent 65%
+        ),
+        linear-gradient(
+            135deg,
+            #080b16,
+            #11172a,
+            #080b16
+        );
+}
+
+.final-content {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    max-width: 650px;
+    text-align: center;
+    animation: finalAppear 2s ease both;
+}
+
+.final-star {
+    color: #d8c18b;
+    font-size: 42px;
+    margin-bottom: 25px;
+    animation: finalStarGlow 3s ease-in-out infinite alternate;
+}
+
+.final-content h2 {
+    color: #e6d4a8;
+    font-family: 'Cinzel', serif;
+    font-size: clamp(2rem, 7vw, 3.5rem);
+    font-weight: 400;
+    letter-spacing: 3px;
+    margin-bottom: 25px;
+}
+
+.final-divider {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+    color: #d8c18b;
+    font-size: 22px;
+    margin: 25px 0;
+}
+
+.final-divider span {
+    width: 65px;
+    height: 1px;
+    background: linear-gradient(
+        to right,
+        transparent,
+        #d8c18b,
+        transparent
+    );
+}
+
+.final-content h3 {
+    color: #f5f1e9;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(1.8rem, 6vw, 2.7rem);
+    font-weight: 400;
+    font-style: normal;
+    letter-spacing: 1px;
+    margin-top: 25px;
+}
+
+@keyframes finalAppear {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+        filter: blur(8px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+        filter: blur(0);
+    }
+}
+
+@keyframes finalStarGlow {
+    from {
+        opacity: 0.5;
+        transform: scale(0.9);
+        text-shadow: 0 0 5px #d8c18b;
+    }
+    to {
+        opacity: 1;
+        transform: scale(1.15);
+        text-shadow: 0 0 25px #d8c18b;
+    }
+}

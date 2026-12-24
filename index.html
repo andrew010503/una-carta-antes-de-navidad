@@ -1,0 +1,293 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Una carta que debía llegar antes de Navidad</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+    <!-- ESCENA 1: BIENVENIDA -->
+
+    <main class="intro" id="intro">
+
+        <div class="snow-container" id="snow"></div>
+
+        <div class="intro-content">
+
+            <p class="eyebrow">UNA NAVIDAD DIFERENTE</p>
+
+            <h1>
+                Una carta que debía llegar<br>
+                <span>antes de Navidad</span>
+            </h1>
+
+            <p class="recipient">Para Alexander</p>
+
+            <p class="intro-message">
+                Hay cosas que merecen ser entregadas
+                de una manera especial...
+            </p>
+
+            <button id="startButton">
+                Descubrir mi carta
+            </button>
+
+        </div>
+
+        <div class="bottom-text">
+            HOGWARTS · NAVIDAD 2026
+        </div>
+
+    </main>
+
+
+    <!-- ESCENA 2: LA CARTA -->
+
+    <section class="letter-scene hidden" id="letterScene">
+
+        <div class="letter-background"></div>
+
+        <div class="letter-content">
+
+            <p class="letter-eyebrow">
+                CORREO ESPECIAL DE HOGWARTS
+            </p>
+
+            <h2>
+                Tienes una carta<br>
+                pendiente por abrir.
+            </h2>
+
+            <p class="letter-description">
+                Algunas cosas merecen esperar
+                el momento adecuado para ser descubiertas.
+            </p>
+
+            <div class="envelope-container" id="envelope">
+
+                <div class="envelope-back"></div>
+
+                <div class="letter-paper" id="letterPaper">
+
+                    <div class="paper-content">
+
+                        <p class="paper-heading">
+                            ESCUELA DE MAGIA Y HECHICERÍA
+                        </p>
+
+                        <div class="paper-divider"></div>
+
+                        <h3>Querido Alexander:</h3>
+
+                        <p>
+                            Hay mensajes que no necesitan
+                            una lechuza para encontrar
+                            a su destinatario.
+                        </p>
+
+                        <p>
+                            Y este es uno de ellos.
+                        </p>
+
+                        <p class="paper-signature">
+                            Con cariño...
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div class="envelope-front">
+                    <div class="envelope-flap"></div>
+                </div>
+
+                <button class="wax-seal" id="waxSeal" aria-label="Abrir la carta">
+                    <span>AG</span>
+                    <small>✦</small>
+                </button>
+
+                <div class="touch-indicator" id="touchIndicator">
+                    <img src="assets/images/varita.png" alt="" class="magic-wand">
+                </div>
+
+            </div>
+
+            <button class="read-letter-button" id="readLetterButton">
+                Leer carta
+                <span>✦</span>
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- ESCENA 3: LA CARTA COMPLETA -->
+
+    <section class="message-scene hidden" id="messageScene">
+
+        <div class="message-background"></div>
+
+        <div class="parchment-container">
+
+            <div class="parchment">
+
+                <div class="parchment-decoration">✦</div>
+
+                <p class="parchment-heading">
+                    UN MENSAJE PARA ESTA NAVIDAD
+                </p>
+
+                <div class="parchment-divider"></div>
+
+                <div class="message-text">
+
+                    <h2 class="letter-greeting">
+                        Querido Alexander:
+                    </h2>
+
+                    <p class="letter-paragraph">
+                        Hay personas que llegan a nuestras vidas y, sin hacer demasiado ruido, terminan convirtiéndose en una parte bonita de nuestros días.
+                    </p>
+
+                    <p class="letter-paragraph">
+                        Esta Navidad quería regalarte algo diferente. Algo que el viento no se lleve de pronto, que trascienda el instante de una ilusión en este universo llamado vida, donde todo parece tan etéreo y efímero; algo que el afán de los días no termine arrastrando por sus caminos.
+                    </p>
+
+                    <p class="letter-paragraph">
+                        Espero que nunca te falten motivos para sonreír, personas que te hagan sentir querido, sueños que te emocionen y momentos que te recuerden lo bonito que puede ser estar aquí. Deseo que la vida te sorprenda de maneras increíbles y que, incluso en los días difíciles, siempre encuentres algo que te permita recuperar la fe y la ilusión.
+                    </p>
+
+                    <p class="letter-paragraph">
+                        Quiero que sepas que me alegra haber coincidido contigo en este instante universal. Disfruto recordar las conversaciones, los momentos compartidos y esas pequeñas cosas que, sin planearlo, terminan adquiriendo un significado que trasciende lo terrenal. A veces no somos conscientes de lo significativo que puede llegar a ser un solo instante de conexión; tanto, que incluso puede llevar a alguien hasta la locura.
+                    </p>
+
+                    <p class="letter-paragraph">
+                        Dicen que cuando alguien realmente quiere encontrarse con otra persona, está dispuesto a recorrer 365 caminos para conseguirlo. Y quizás lo más bonito sería descubrir que, al otro lado, alguien también tiene ganas de dar, así sea, un solo paso.
+                    </p>
+
+                    <p class="letter-paragraph">
+                        No sé por qué caminos misteriosos nos hará transitar la vida, pero sí sé que hay encuentros que vale la pena agradecer. De esos que se sienten como tener el instante de un todo en la palma de la mano; como el nacimiento auténtico y único de una emoción que, aunque no sepamos hasta dónde nos llevará, merece ser vivida.
+                    </p>
+
+                    <p class="letter-paragraph">
+                        Por eso, si esta carta tiene algún propósito, es recordarte que hay alguien en este cosmos que te desea instantes de felicidad, que guarda con cariño cada recuerdo entre los fragmentos de su memoria y que espera, de corazón, que la vida te lleve por un camino que, al final de todo, vuelva a cruzarte conmigo.
+                    </p>
+
+                    <p class="letter-paragraph letter-christmas">
+                        Feliz Navidad, Alexander.
+                    </p>
+
+                    <p class="letter-paragraph letter-closing">
+                        Que nunca pierdas esa capacidad de encontrar magia en las cosas pequeñas…
+                    </p>
+
+                    <p class="letter-paragraph letter-signature">
+                        Con cariño.
+                    </p>
+
+                </div>
+
+                <div class="parchment-footer">
+                    ✦ HOGWARTS · NAVIDAD 2026 ✦
+                </div>
+
+                <button class="continue-memory-button" id="continueMemoryButton">
+    Descubrir un recuerdo
+    <span>✦</span>
+</button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ESCENA 4: EL PENSADERO -->
+
+<section class="memory-scene hidden" id="memoryScene">
+
+    <div class="memory-background"></div>
+
+    <div class="memory-content">
+
+        <p class="memory-eyebrow">
+            PENSADERO DE HOGWARTS
+        </p>
+
+        <h2>
+            Hay recuerdos que merecen
+            permanecer en el tiempo.
+        </h2>
+
+        <p class="memory-description">
+            Algunos instantes son demasiado especiales
+            para quedarse solamente en la memoria.
+        </p>
+
+        <div class="pensieve-container">
+            <div class="pensieve-glow"></div>
+            <div class="pensieve-basin">
+                <div class="pensieve-liquid"></div>
+            </div>
+            <div class="memory-particles">✦</div>
+        </div>
+
+        <p class="memory-instruction">
+            Un recuerdo espera ser descubierto...
+        </p>
+
+        <button id="revealMemoryButton">
+            Revelar recuerdo
+            <span>✦</span>
+        </button>
+
+        <div class="memory-video-container hidden" id="memoryVideoContainer">
+
+            <video id="alexanderVideo" controls playsinline preload="metadata">
+                <source src="assets/video/alexander.mp4" type="video/mp4">
+                Tu navegador no puede reproducir este video.
+            </video>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ESCENA 5: EL FINAL -->
+<section class="final-scene hidden" id="finalScene">
+
+    <div class="final-background"></div>
+
+    <div class="final-content">
+
+        <div class="final-star">✦</div>
+
+        <h2>Feliz Navidad</h2>
+
+        <div class="final-divider">
+            <span></span>
+            ✧
+            <span></span>
+        </div>
+
+        <h3>Y feliz vida, wapito. 🤍</h3>
+
+    </div>
+
+</section>
+
+<audio id="backgroundMusic" loop preload="auto">
+    <source src="assets/audio/bg.mp3" type="audio/mpeg">
+</audio>
+
+    <script src="js/main.js"></script>
+
+</body>
+</html>
